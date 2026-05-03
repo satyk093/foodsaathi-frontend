@@ -12,6 +12,7 @@ import OrderHistory from "./pages/Order/OrderHistory";
 import DonationPage from "./pages/Donation/DonationPage";
 import VolunteerPage from "./pages/Volunteer/VolunteerPage";
 import NGOPage from "./pages/NGO/NGOPage";
+import EcommercePage from "./pages/Ecommerce/EcommercePage";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -28,7 +29,9 @@ function App() {
     <BrowserRouter>
       <ToastProvider>
         <Routes>
-          <Route path="/" element={<HomePage />} />
+          <Route path="/" element={<EcommercePage />} />
+          <Route path="/ecommerce" element={<EcommercePage />} />
+          <Route path="/home" element={<HomePage />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="/food" element={<FoodPage setCart={setCart} />} />
